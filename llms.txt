@@ -1,0 +1,33 @@
+# Gram
+
+> Gram je aplikacija za vođenje restoranske kuhinje: HACCP evidencije s fotografijom termometra, prijem robe, alergeni, otpis, normativi, kalo i food cost. Napravio ju je kuhar iz Splita, za restorane, konobe i hotelske kuhinje u Hrvatskoj.
+
+> Gram is a kitchen management app for restaurants in Croatia: HACCP records with a photo of the thermometer, goods receiving, allergens, waste, recipes, trim loss and food cost. Built by a chef from Split for restaurants, taverns and hotel kitchens.
+
+## Što Gram radi
+
+- HACCP bez papira: temperature hladnjaka, zamrzivača i vitrina, prijem robe, termička obrada, hlađenje, ulje, čišćenje, DDD i liste smjene.
+- Uz svako mjerenje ide fotografija termometra s vremenom i imenom.
+- Kad je temperatura izvan granice, upis se sprema tek s korektivnom mjerom (što je napravljeno, tko i kada).
+- Inspekcija: jedan ekran pokaže koliko je kuhinja spremna u zadnjih 30 dana, a sve evidencije za mjesec ispisuju se odjednom.
+- Kontrola unosa: Gram šefu pokaže sumnjive upise (isti broj danima, nema slike, upis unatrag, prebrzo kvačkanje).
+- Normativi, izvagani kalo i food cost po jelu; kad se promijeni cijena namirnice, sva jela se preračunaju.
+- Otpis s razlogom i vrijednošću.
+- 14 EU alergena po sastojku, zbrojeni po jelu.
+- Uloge: vlasnik, šef kuhinje, kuhar, konobar, perač. Svatko ulazi svojim PIN-om.
+- 20 jezika: svaki radnik radi na svom jeziku (npr. nepalski, filipinski, hindski, bengalski, arapski, kineski), a izvješća za inspekciju su na hrvatskom.
+- Radi na mobitelu, tabletu i računalu, bez App Storea i Google Playa (web aplikacija na gramcontrol.com/app).
+
+## Kome je namijenjen
+
+Restorani, konobe, bistroi i hotelske kuhinje u Hrvatskoj koji vode HACCP evidencije i žele znati stvarnu cijenu svojih jela.
+
+## Tko stoji iza
+
+Lucian Martinis, kuhar iz Splita (Kul IN, ALMA, ZŠEM; tri godine u Michelinovim kuhinjama, uključujući Le Calandre). Voditelj razvoja restorana Gudin na splitskom Pazaru.
+
+## Kontakt
+
+- Stranica: https://gramcontrol.com
+- Aplikacija: https://gramcontrol.com/app
+- Besplatan demo: WhatsApp https://wa.me/38598210586
